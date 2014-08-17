@@ -4,6 +4,6 @@ To download and install, go to the [Arduino uREST github page](https://github.co
 
 This wiki has documentation (under development):
 
-* [Hardware Setup](URL_Hardware_Setup)
+* [Hardware Setup](Hardware-Setup)
 * [uHTTP API](uHTTP-API)
 * [uREST API](uREST-API)
