@@ -6,4 +6,4 @@ This wiki has documentation (under development):
 
 * [Hardware Setup](URL_Hardware_Setup)
 * [uHTTP API](URL_uHTTP_API)
-* [uHREST API](URL_uREST_API)
+* [uREST API](URL_uREST_API)
