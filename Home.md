@@ -1,17 +1,9 @@
-Welcome to the uREST wiki!
+The Arduino uREST library lets you control your Arduino through a REST-like call via your web browser.
 
-uREST belongs to another library "uHTTP".
+To download and install, go to the [Arduino uREST github page](https://github.com/nomadnt/uREST).
 
-#### uHTTP ####
-uHTTP provide methods to navigate HTTP request to Arduino Ethernet.
+This wiki has documentation (under development):
 
-#### uREST ####
-uREST provide an elegant way to parse and process a REST call from any browser and any device
-
-METHOD        | URI           | DESCRIPTION
-------------- | ------------- | -------------
-GET           | /{PIN}/HIGH   | Call digitalWrite(pin, HIGH);
-GET           | /{PIN}/LOW    | Call digitalWrite(pin, LOW);
-GET           | /{PIN}/{VALUE}| Call digitalWrite(pin, VALUE);
-GET           | /{PIN}/INPUT  | Call pinMode(pin, INPUT);
-GET           | /{PIN}/OUTPUT | Call pinMode(pin, OUTPUT);
+* [Hardware Setup](URL_Hardware_Setup)
+* [uHTTP API](URL_uHTTP_API)
+* [uHREST API](URL_uREST_API)
