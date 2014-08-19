@@ -5,4 +5,3 @@ To download and install, go to the [Arduino uREST github page](https://github.co
 This wiki has documentation (under development):
 
 * [uHTTP API](uHTTP-API)
-* [uREST API](uREST-API)
