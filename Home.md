@@ -5,4 +5,4 @@ To download and install, go to the [Arduino uHTTP github page](https://github.co
 This wiki has documentation (under development):
 
 * [uHTTP API](uHTTP-API)
-* [uREST](uREST-INO)
+* [uREST](uREST)
