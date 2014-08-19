@@ -1,6 +1,6 @@
-The Arduino uREST library lets you control your Arduino through a REST-like call via your web browser.
+uHTTP is a tiny library for Arduino that provide a very manner way to access to HTTP request data
 
-To download and install, go to the [Arduino uREST github page](https://github.com/nomadnt/uREST).
+To download and install, go to the [Arduino uHTTP github page](https://github.com/nomadnt/uHTTP).
 
 This wiki has documentation (under development):
 
