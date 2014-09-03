@@ -33,7 +33,3 @@ Get requested data.
 Get specified key from data.
 
 `request.data(const char *key);`
-
-Send response.
-
-`request.render(const __FlashStringHelper *status, const char *body);`
