@@ -4,7 +4,7 @@ To download and install, go to the [Arduino uHTTP github page](https://github.co
 
 This wiki has documentation (under development):
 
-** uHTTP Class **
+**uHTTP Class**
 
 * [uHTTP()](uHTTP())
 * [available()](available())
