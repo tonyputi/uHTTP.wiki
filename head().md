@@ -47,6 +47,9 @@ void loop(){
         // Get Basic Authorization token:
         Serial.print(F("Authorization: "));
         Serial.println(head.auth);
+        // Get Origin for CORS (Cross-origin resource sharing):
+        Serial.print(F("Origin: "));
+        Serial.println(head.orig);
 
         response.println("HTTP/1.1 200 OK");
         response.println("Content-Type: text/plain");
