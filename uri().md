@@ -49,7 +49,7 @@ void loop(){
         Serial.print(F("URI: "));
         Serial.println(server.uri());
    
-        // Get only first segment from uri: (ie. from "/foo/bar" it will return "foo")
+        // Get only first segment from uri:
         // ie. from "http://192.168.0.254/foo/bar" it will return "foo"
         Serial.print(F("Segment[1]: "));
         Serial.println(server->uri(1));
