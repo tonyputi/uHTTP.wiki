@@ -1,16 +1,18 @@
 # method() #
 
 ## Description ##
-Get processed request method
+Get processed request method.
 
 ## Syntax ##
 `server.method();`
 
+`server.method(method);`
+
 ## Parameters ##
-None
+__method:__ the type of method to check for current request. You can find all METHOD defines at [uHTTP.h](https://github.com/nomadnt/uHTTP/blob/master/uHTTP.h) 
 
 ## Returns ##
-integer number
+integer number when no parameter passed. Else if method is passed as argument the return value will be a boolean. True if method is equals to the current request method and false otherwise.
 
 ## Example ##
 ```c
@@ -36,6 +38,7 @@ void setup(){
 void loop(){
     EthernetClient response = server.available();
     if(response){
+        // This is the first way to get method
         switch(server.method()){
             case uHTTP_METHOD_GET:
                 Serial.println(F("METHOD: GET"));
@@ -49,6 +52,11 @@ void loop(){
             case uHTTP_METHOD_DELETE:
                 Serial.println(F("METHOD: DELETE"));
                 break;
+        }
+
+        // or you can simply check if request method is POST by:
+        if(server.method(uHTTP_METHOD_POST)){
+            // do something here
         }
 
         response.println("HTTP/1.1 200 OK");
