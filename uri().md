@@ -52,7 +52,7 @@ void loop(){
         // Get only first segment from uri:
         // ie. from "http://192.168.0.254/foo/bar" it will return "foo"
         Serial.print(F("Segment[1]: "));
-        Serial.println(server->uri(1));
+        Serial.println(server.uri(1));
 
         // Or you can check if entire uri is equals to the given value:
         if(server.uri("/foo/bar")){
