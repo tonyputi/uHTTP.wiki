@@ -41,16 +41,16 @@ void loop(){
         // This is the first way to get method
         switch(server.method()){
             case uHTTP_METHOD_GET:
-                Serial.println(F("METHOD: GET"));
+                // do something here
                 break;
             case uHTTP_METHOD_POST:
-                Serial.println(F("METHOD: POST"));
+                // do something else here
                 break;
             case uHTTP_METHOD_PUT:
-                Serial.println(F("METHOD: PUT"));
+                // do something else here
                 break;
             case uHTTP_METHOD_DELETE:
-                Serial.println(F("METHOD: DELETE"));
+                // do something else here
                 break;
         }
 
