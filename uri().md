@@ -17,15 +17,13 @@ __segment:__ the index segment of url (see example below)
 __uri:__ the uri string to compare to current request uri
 
 ## Returns ##
-char array containing uri if no uri string argument is passed. Else return true if the passed uri is equals to current request uri or part of it.
+const char array containing uri if no uri string argument is passed. Else return true if the passed uri is equals to current request uri or part of it.
 
 ## Example ##
 ```c
 #include <SPI.h>
 #include <Ethernet.h>
 #include <uHTTP.h>
-
-using namespace uhttp;
 
 byte macaddr[6] = {0x00, 0x01, 0x02, 0x03, 0x04, 0x05};
 byte ip4addr[4] = {192, 168, 0, 254};
