@@ -8,6 +8,7 @@ This wiki has documentation:
 
 * [uHTTP()](uHTTP())
 * [available()](available())
+* [begin()](begin())
 * [body()](body())
 * [data()](data())
 * [head()](head())
