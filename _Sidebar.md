@@ -1,0 +1,1 @@
+<a href='https://pledgie.com/campaigns/28538'><img alt='Click here to lend your support to: uHTTP and make a donation at pledgie.com !' src='https://pledgie.com/campaigns/28538.png?skin_name=chrome' border='0' ></a>
