@@ -10,7 +10,7 @@ Get processed request body.
 None
 
 ## Returns ##
-const char array max 64 chars length. It is possible to change this value from [uHTTP.h](https://github.com/nomadnt/uHTTP/blob/master/uHTTP.h)
+const char array max 255 chars length. It is possible to change this value from [uHTTP.h](https://github.com/nomadnt/uHTTP/blob/master/uHTTP.h)
 
 ## Example ##
 ```c
